@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = 'Notification Inbox'
+rootProject.name = 'NotifySave'
 include ':app'

@@ -1,5 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">Архив уведомлений</string>
+    <string name="app_name">NotifySave</string>
+    <string name="notification_access_explanation">NotifySave сохраняет текст уведомлений на телефоне. В настройках Android выберите NotifySave и разрешите доступ.</string>
     <style name="InboxTheme" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:colorAccent">#65439C</item>

@@ -180,7 +180,7 @@ public final class MainActivity extends Activity {
         LinearLayout header = row();
         pad(header, 20, 10, 20, 10);
         header.addView(mark(), new LinearLayout.LayoutParams(dp(42), dp(42)));
-        TextView wordmark = text("Архив уведомлений", 17, INK, true);
+        TextView wordmark = text(getString(R.string.app_name), 17, INK, true);
         LinearLayout.LayoutParams titleSpace = new LinearLayout.LayoutParams(0, -2, 1);
         titleSpace.setMarginStart(dp(12));
         header.addView(wordmark, titleSpace);
@@ -315,7 +315,7 @@ public final class MainActivity extends Activity {
                 return;
             }
             new AlertDialog.Builder(this).setTitle("Доступ к уведомлениям")
-                    .setMessage("Архив сохраняет текст уведомлений в памяти этого телефона. В настройках Android выберите «Архив уведомлений» и разрешите доступ.")
+                    .setMessage(R.string.notification_access_explanation)
                     .setNegativeButton("Отмена", null)
                     .setPositiveButton("Открыть настройки", (dialog, which) -> accessSettings()).show();
         });
